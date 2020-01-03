@@ -3,6 +3,10 @@ Welcome to the aws-utils wiki!
 ## Features added for next release
 - Nothing yet
 
+## 0.94
+_2020-01-03_
+- Updated dependencies
+
 ## 0.93
 _2019-07-24_
 - Updated dependencies
