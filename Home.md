@@ -4,11 +4,11 @@ Welcome to the aws-utils wiki!
 - Nothing yet
 ## 0.96
 _2020-02-25_
-- Added Message method `getNumberOfTimesRead` which returns the number of times a message has been read from the queue but not deleted. This can be used to delete message that which handling has failed X times.
+- Added `Message` method `getNumberOfTimesRead` which returns the number of times a message has been read from the queue but not deleted. This can be used to handle messages (for example logging and deleting) whos handling has failed X times after being read from queue.
 
 ## 0.95
 _2020-01-29_
-- Added SqsProducer property `guaranteedOrder`. 
+- Added `SqsProducer` property `guaranteedOrder`. 
     - If set to true, all messages have the same group id. As the queues are FIFO queues no message can be read until the first is deleted. 
     - If set to false, all messages have a unique group id. This allows the message after the first to be read if the first is invisible. But as the queues are FIFO it is guaranteed that there are no duplicate messages as opposed to standard queues. 
 
