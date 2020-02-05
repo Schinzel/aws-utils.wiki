@@ -2,6 +2,9 @@ Welcome to the aws-utils wiki!
 
 ## Features added for next release
 - Nothing yet
+## 0.96
+_2020-02-25_
+- Added Message method `getNumberOfTimesRead` which returns the number of times a message has been read from the queue but not deleted. This can be used to delete message that which handling has failed X times.
 
 ## 0.95
 _2020-01-29_
